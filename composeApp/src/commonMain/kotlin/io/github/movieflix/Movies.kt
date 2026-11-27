@@ -1,4 +1,4 @@
-package io.github.reelodds
+package io.github.movieflix
 
 import kotlinx.serialization.json.Json
 import kotlinx.serialization.json.JsonArray

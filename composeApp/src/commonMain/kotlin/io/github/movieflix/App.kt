@@ -1,4 +1,4 @@
-package io.github.reelodds
+package io.github.movieflix
 
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
@@ -21,7 +21,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
-import reelodds.composeapp.generated.resources.Res
+import movieflix.composeapp.generated.resources.Res
 
 private sealed interface LoadState {
     data object Loading : LoadState
@@ -73,7 +73,7 @@ private fun Main(predictor: Predictor, movies: List<Movie>) {
         topBar = {
             Column {
                 Text(
-                    "ReelOdds",
+                    "MovieFlix",
                     style = MaterialTheme.typography.headlineSmall,
                     color = MaterialTheme.colorScheme.primary,
                     modifier = Modifier.padding(start = 20.dp, top = 16.dp, bottom = 8.dp),

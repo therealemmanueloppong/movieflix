@@ -1,4 +1,4 @@
-package io.github.reelodds
+package io.github.movieflix
 
 import kotlin.math.abs
 import kotlin.math.exp

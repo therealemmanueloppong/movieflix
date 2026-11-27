@@ -1,4 +1,4 @@
-rootProject.name = "reelodds"
+rootProject.name = "movieflix"
 
 pluginManagement {
     repositories {

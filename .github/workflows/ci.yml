@@ -31,7 +31,7 @@ jobs:
       - run: ./gradlew :androidApp:assembleDebug --no-daemon
       - uses: actions/upload-artifact@v4
         with:
-          name: reelodds-debug-apk
+          name: movieflix-debug-apk
           path: androidApp/build/outputs/apk/debug/*.apk
 
   web:

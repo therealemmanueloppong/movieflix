@@ -1,4 +1,4 @@
-package io.github.reelodds
+package io.github.movieflix
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box

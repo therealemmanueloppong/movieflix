@@ -5,11 +5,11 @@ plugins {
 }
 
 android {
-    namespace = "io.github.reelodds.android"
+    namespace = "io.github.movieflix.android"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "io.github.reelodds"
+        applicationId = "io.github.movieflix"
         minSdk = 24
         targetSdk = 36
         versionCode = 1

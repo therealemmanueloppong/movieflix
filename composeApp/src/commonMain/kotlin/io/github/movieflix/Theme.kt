@@ -1,4 +1,4 @@
-package io.github.reelodds
+package io.github.movieflix
 
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.ui.graphics.Color

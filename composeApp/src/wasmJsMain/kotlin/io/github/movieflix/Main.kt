@@ -1,4 +1,4 @@
-package io.github.reelodds
+package io.github.movieflix
 
 import androidx.compose.ui.ExperimentalComposeUiApi
 import androidx.compose.ui.window.ComposeViewport

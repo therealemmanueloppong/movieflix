@@ -10,7 +10,7 @@ plugins {
 
 kotlin {
     androidLibrary {
-        namespace = "io.github.reelodds.shared"
+        namespace = "io.github.movieflix.shared"
         compileSdk = 37
         minSdk = 24
     }
@@ -49,6 +49,6 @@ kotlin {
 
 compose.desktop {
     application {
-        mainClass = "io.github.reelodds.MainKt"
+        mainClass = "io.github.movieflix.MainKt"
     }
 }
