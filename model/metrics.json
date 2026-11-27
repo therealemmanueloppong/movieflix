@@ -1,0 +1,14 @@
+{
+ "seed": 42,
+ "titles": 48498,
+ "trainTitles": 38798,
+ "testTitles": 9700,
+ "positiveRate": 0.2846,
+ "accuracy": 0.7586,
+ "baselineAccuracy": 0.7155,
+ "rocAuc": 0.7886,
+ "logLoss": 0.4823,
+ "baselineLogLoss": 0.5972,
+ "minVotes": 1000,
+ "threshold": 7.0
+}

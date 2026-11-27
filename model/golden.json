@@ -1,0 +1,356 @@
+{
+ "tolerance": 1e-06,
+ "cases": [
+  {
+   "genres": [
+    "Drama"
+   ],
+   "runtime": 79,
+   "year": 1919,
+   "probability": 0.6405174593
+  },
+  {
+   "genres": [
+    "Drama"
+   ],
+   "runtime": 80,
+   "year": 1920,
+   "probability": 0.6645154275
+  },
+  {
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "runtime": 94,
+   "year": 1999,
+   "probability": 0.1090691215
+  },
+  {
+   "genres": [
+    "Comedy",
+    "Romance"
+   ],
+   "runtime": 95,
+   "year": 2000,
+   "probability": 0.1340706934
+  },
+  {
+   "genres": [
+    "Action",
+    "Adventure",
+    "Sci-Fi"
+   ],
+   "runtime": 124,
+   "year": 2025,
+   "probability": 0.0638985778
+  },
+  {
+   "genres": [
+    "Horror"
+   ],
+   "runtime": 140,
+   "year": 2030,
+   "probability": 0.1680978176
+  },
+  {
+   "genres": [
+    "Documentary"
+   ],
+   "runtime": 40,
+   "year": 1950,
+   "probability": 0.8730498423
+  },
+  {
+   "genres": [
+    "Animation",
+    "Family"
+   ],
+   "runtime": 300,
+   "year": 2015,
+   "probability": 0.8432485131
+  },
+  {
+   "genres": [
+    "Crime",
+    "Drama",
+    "Thriller"
+   ],
+   "runtime": 109,
+   "year": 1975,
+   "probability": 0.3901321517
+  },
+  {
+   "genres": [
+    "Western"
+   ],
+   "runtime": 125,
+   "year": 1960,
+   "probability": 0.4561715916
+  },
+  {
+   "genres": [
+    "Drama"
+   ],
+   "runtime": 110,
+   "year": 2024,
+   "probability": 0.3587305734
+  },
+  {
+   "genres": [
+    "Sci-Fi"
+   ],
+   "runtime": 210,
+   "year": 1957,
+   "probability": 0.7184668941
+  },
+  {
+   "genres": [
+    "Animation",
+    "Sport"
+   ],
+   "runtime": 92,
+   "year": 1912,
+   "probability": 0.8616103923
+  },
+  {
+   "genres": [
+    "Romance",
+    "War"
+   ],
+   "runtime": 227,
+   "year": 2002,
+   "probability": 0.4948942378
+  },
+  {
+   "genres": [
+    "Animation",
+    "Talk-Show"
+   ],
+   "runtime": 170,
+   "year": 1948,
+   "probability": 0.9616786134
+  },
+  {
+   "genres": [
+    "War"
+   ],
+   "runtime": 243,
+   "year": 1984,
+   "probability": 0.7150799891
+  },
+  {
+   "genres": [
+    "Music",
+    "Sci-Fi"
+   ],
+   "runtime": 157,
+   "year": 1929,
+   "probability": 0.8387641395
+  },
+  {
+   "genres": [
+    "Music"
+   ],
+   "runtime": 271,
+   "year": 1908,
+   "probability": 0.8975438877
+  },
+  {
+   "genres": [
+    "Documentary",
+    "Mystery",
+    "Sci-Fi"
+   ],
+   "runtime": 222,
+   "year": 1946,
+   "probability": 0.9627525768
+  },
+  {
+   "genres": [
+    "Western"
+   ],
+   "runtime": 156,
+   "year": 2016,
+   "probability": 0.2341169059
+  },
+  {
+   "genres": [
+    "Comedy",
+    "Romance",
+    "War"
+   ],
+   "runtime": 169,
+   "year": 1905,
+   "probability": 0.8260064678
+  },
+  {
+   "genres": [
+    "Biography",
+    "Romance"
+   ],
+   "runtime": 280,
+   "year": 1997,
+   "probability": 0.5884912609
+  },
+  {
+   "genres": [
+    "Fantasy",
+    "War"
+   ],
+   "runtime": 276,
+   "year": 1948,
+   "probability": 0.7701280882
+  },
+  {
+   "genres": [
+    "History"
+   ],
+   "runtime": 247,
+   "year": 1924,
+   "probability": 0.8936680451
+  },
+  {
+   "genres": [
+    "Animation",
+    "News"
+   ],
+   "runtime": 126,
+   "year": 1929,
+   "probability": 0.9780196861
+  },
+  {
+   "genres": [
+    "Mystery",
+    "War"
+   ],
+   "runtime": 81,
+   "year": 2009,
+   "probability": 0.126057525
+  },
+  {
+   "genres": [
+    "Animation",
+    "News"
+   ],
+   "runtime": 240,
+   "year": 2009,
+   "probability": 0.911050285
+  },
+  {
+   "genres": [
+    "Sci-Fi",
+    "Talk-Show"
+   ],
+   "runtime": 274,
+   "year": 1937,
+   "probability": 0.7694915549
+  },
+  {
+   "genres": [
+    "News"
+   ],
+   "runtime": 206,
+   "year": 1918,
+   "probability": 0.9132224176
+  },
+  {
+   "genres": [
+    "Action",
+    "Comedy",
+    "Sci-Fi"
+   ],
+   "runtime": 243,
+   "year": 1987,
+   "probability": 0.3751752485
+  },
+  {
+   "genres": [
+    "Documentary",
+    "News"
+   ],
+   "runtime": 185,
+   "year": 1960,
+   "probability": 0.9844477045
+  },
+  {
+   "genres": [
+    "Action",
+    "Music"
+   ],
+   "runtime": 104,
+   "year": 1915,
+   "probability": 0.4851600899
+  },
+  {
+   "genres": [
+    "Mystery",
+    "Western"
+   ],
+   "runtime": 263,
+   "year": 1974,
+   "probability": 0.415153257
+  },
+  {
+   "genres": [
+    "Sci-Fi"
+   ],
+   "runtime": 189,
+   "year": 1983,
+   "probability": 0.5955763153
+  },
+  {
+   "genres": [
+    "Animation",
+    "Horror"
+   ],
+   "runtime": 247,
+   "year": 1939,
+   "probability": 0.893135614
+  },
+  {
+   "genres": [
+    "Action",
+    "Family"
+   ],
+   "runtime": 296,
+   "year": 1928,
+   "probability": 0.8049891529
+  },
+  {
+   "genres": [
+    "Fantasy"
+   ],
+   "runtime": 299,
+   "year": 2011,
+   "probability": 0.4406950695
+  },
+  {
+   "genres": [
+    "Crime"
+   ],
+   "runtime": 254,
+   "year": 1907,
+   "probability": 0.8831158155
+  },
+  {
+   "genres": [
+    "Documentary",
+    "Drama",
+    "Thriller"
+   ],
+   "runtime": 72,
+   "year": 1972,
+   "probability": 0.8555922404
+  },
+  {
+   "genres": [
+    "Sci-Fi",
+    "Western"
+   ],
+   "runtime": 146,
+   "year": 1953,
+   "probability": 0.4352707972
+  }
+ ]
+}
