@@ -11,7 +11,7 @@ plugins {
 kotlin {
     androidLibrary {
         namespace = "io.github.reelodds.shared"
-        compileSdk = 36
+        compileSdk = 37
         minSdk = 24
     }
 

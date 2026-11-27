@@ -6,7 +6,7 @@ plugins {
 
 android {
     namespace = "io.github.reelodds.android"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "io.github.reelodds"
